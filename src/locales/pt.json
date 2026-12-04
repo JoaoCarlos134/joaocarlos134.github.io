@@ -61,9 +61,9 @@
         "name": "Loom",
         "hook": "Sistema de recomendação entre domínios (anime, mangá, livros, música, filmes e séries) que roda como aplicativo desktop local, sem servidor e sem nuvem.",
         "highlights": [
-          "~84 mil obras de dez fontes, reconciliadas entre fontes e calibradas numa única escala de popularidade",
+          "~84 mil obras de nove fontes, reconciliadas entre fontes e calibradas numa única escala de popularidade",
           "Dois modelos servidos pela API: embeddings de texto e filtragem colaborativa item-item sobre 25 milhões de avaliações",
-          "Recomenda num domínio que você nunca avaliou, a partir do seu gosto em outro; 778 testes, ruff e mypy sem achados"
+          "Recomenda num domínio que você nunca avaliou, a partir do seu gosto em outro; 1.113 testes, ruff e mypy sem achados"
         ]
       }
     }

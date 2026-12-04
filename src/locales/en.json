@@ -61,9 +61,9 @@
         "name": "Loom",
         "hook": "A cross-domain recommender (anime, manga, books, music, movies and TV) that runs as a local desktop app, with no server and no cloud.",
         "highlights": [
-          "~84,000 works from ten sources, reconciled across sources and calibrated onto one popularity scale",
+          "~84,000 works from nine sources, reconciled across sources and calibrated onto one popularity scale",
           "Two models served by the API: text embeddings and item-item collaborative filtering over 25M ratings",
-          "Recommends in a domain you have never rated, from your taste in another; 778 tests, ruff- and mypy-clean"
+          "Recommends in a domain you have never rated, from your taste in another; 1,113 tests, ruff- and mypy-clean"
         ]
       }
     }
