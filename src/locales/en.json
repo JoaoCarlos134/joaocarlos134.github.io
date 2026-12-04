@@ -117,7 +117,8 @@
         "title": "Soiling Status Detection in Photovoltaic Energy Systems Using Machine Learning and Weather Data for Cleaning Alerts",
         "venue": "Energies, vol. 19, p. 1964",
         "year": "2026",
-        "tag": "JCR-indexed"
+        "tag": "JCR-indexed",
+        "url": "https://doi.org/10.3390/en19081964"
       },
       {
         "authors": "Luz, T. J.; Leone, A. S.; Tonolo, E. A.; Rambo, M. V. H.; Jachenski, J. C.; Mantovan, F. M.; Rodolfo, T. A.; Schneider, P. S.; Hammerschmitt, B. K.",
@@ -131,7 +132,8 @@
         "title": "A Comparison of State-of-the-Art Time Series Classification for Demand Estimation in Prosumers",
         "venue": "IOSR Journal of Business and Management, vol. 27, pp. 68–73",
         "year": "2025",
-        "tag": ""
+        "tag": "",
+        "url": "https://www.iosrjournals.org/iosr-jbm/papers/Vol27-issue11/Ser-6/G2711066873.pdf"
       }
     ],
     "patents": [

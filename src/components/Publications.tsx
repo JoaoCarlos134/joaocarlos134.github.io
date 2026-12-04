@@ -9,6 +9,10 @@ interface Article {
   venue: string
   year: string
   tag: string
+  /** Where the paper can be read: the DOI link when the DOI resolves, else the
+   *  publisher's page from the Lattes. Optional: without one the title is plain
+   *  text, never a guessed link. (IOSR's listed DOI is not registered at doi.org.) */
+  url?: string
 }
 
 interface Patent {
@@ -37,7 +41,20 @@ export function Publications() {
         {articles.map((article, i) => (
           <ScrollReveal key={article.title} delay={i * 0.05}>
             <div className="rounded-xl border border-border bg-surface px-5 py-4">
-              <p className="text-sm font-medium leading-snug">{article.title}</p>
+              <p className="text-sm font-medium leading-snug">
+                {article.url ? (
+                  <a
+                    href={article.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline decoration-border underline-offset-4 transition-colors hover:text-accent-strong hover:decoration-accent-strong"
+                  >
+                    {article.title}
+                  </a>
+                ) : (
+                  article.title
+                )}
+              </p>
               <p className="mt-1.5 text-sm text-ink-muted">{article.authors}</p>
               <div className="mt-2.5 flex flex-wrap items-center gap-2 font-mono text-xs text-ink-muted">
                 <span>
