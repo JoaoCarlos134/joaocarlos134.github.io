@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "João Carlos Jachenski Junior: Portfólio",
-    "description": "Engenharia de ML e dados para sistemas fotovoltaicos e de energia. Pesquisa no LACTEC em detecção de sujidade e previsão de demanda, além de projetos open source em Python."
+    "description": "Engenharia de ML e dados para sistemas fotovoltaicos e de energia. Pesquisa no LACTEC (2025 a 2026) em detecção de sujidade e previsão de demanda, além de projetos open source em Python."
   },
   "nav": {
     "about": "Sobre",
@@ -17,13 +17,13 @@
     "name": "João Carlos Jachenski Junior",
     "shortName": "João Carlos",
     "role": "Machine Learning e Dados Aplicados a Sistemas",
-    "tagline": "Pesquisando machine learning aplicado a sistemas fotovoltaicos e energéticos no LACTEC, da detecção de sujidade à previsão de demanda.",
+    "tagline": "Machine learning aplicado a sistemas fotovoltaicos e energéticos, da detecção de sujidade à previsão de demanda. Buscando estágio a partir de 2027.",
     "ctaContact": "Entrar em contato",
     "ctaResume": "Baixar currículo"
   },
   "about": {
     "heading": "Sobre",
-    "body": "Sou estudante de Engenharia Elétrica na Universidade Federal do Paraná (UFPR), com formação técnica em Informática pela TECPUC. Atuo como bolsista de pesquisa nos Institutos Lactec (Instituto de Tecnologia para o Desenvolvimento), no setor CFG, desenvolvendo soluções de machine learning para sistemas elétricos e fotovoltaicos, da detecção de sujidade à previsão de demanda energética."
+    "body": "Sou estudante de Engenharia Elétrica na Universidade Federal do Paraná (UFPR), com formação técnica em Informática pela TECPUC. Fui bolsista de pesquisa nos Institutos Lactec (Instituto de Tecnologia para o Desenvolvimento), no setor CFG, de 2025 a dezembro de 2026, desenvolvendo soluções de machine learning para sistemas elétricos e fotovoltaicos, da detecção de sujidade à previsão de demanda energética. Busco estágio a partir de 2027 em machine learning, ciência de dados ou energia."
   },
   "projects": {
     "heading": "Projetos",
@@ -90,7 +90,7 @@
       {
         "role": "Bolsista de Pesquisa",
         "company": "Institutos Lactec (Setor CFG)",
-        "period": "Desde 2025",
+        "period": "2025 a dez. 2026",
         "bullets": [
           "Desenvolvimento de modelos de machine learning para monitoramento fotovoltaico e previsão de demanda elétrica, contribuindo para 6 programas de computador registrados no INPI e 3 artigos em periódicos.",
           "Atuação em todo o pipeline, do processamento de dados climáticos e de sensores até modelos implantáveis de detecção de sujidade e previsão de carga para sistemas residenciais e de concessionária."
@@ -99,7 +99,7 @@
       {
         "role": "Integrante de Equipe de Pesquisa",
         "company": "Rede Agrointeligente (financiado pela EMBRAPII)",
-        "period": "Desde 2025",
+        "period": "2025 a 2026",
         "bullets": [
           "Contribuição em projeto de pesquisa que desenvolve soluções de geração renovável e armazenamento de energia para sistemas agrícolas irrigados, buscando reduzir custos e emissões de carbono no campo.",
           "Parte de equipe multi-institucional coordenada por Bruno Knevitz Hammerschmitt, ao lado de pesquisadores do LACTEC."
@@ -208,7 +208,7 @@
           "Português (nativo)",
           "Inglês (avançado)",
           "Alemão (intermediário)",
-          "Francês (básico)"
+          "Espanhol (básico)"
         ]
       }
     ]
@@ -257,7 +257,7 @@
     },
     "experience": {
       "place": "Curitiba, Brasil",
-      "info": "LACTEC, Setor CFG (Bolsista de Pesquisa desde 2025)"
+      "info": "LACTEC, Setor CFG (Bolsista de Pesquisa, 2025 a 2026)"
     },
     "publications-articles": {
       "place": "Basileia, Suíça",

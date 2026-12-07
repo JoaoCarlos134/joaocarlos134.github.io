@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "João Carlos Jachenski Junior: Portfolio",
-    "description": "ML and data engineering for photovoltaic and energy systems. Research at LACTEC on soiling detection and demand forecasting, plus open-source Python projects."
+    "description": "ML and data engineering for photovoltaic and energy systems. Research at LACTEC (2025 to 2026) on soiling detection and demand forecasting, plus open-source Python projects."
   },
   "nav": {
     "about": "About",
@@ -17,13 +17,13 @@
     "name": "João Carlos Jachenski Junior",
     "shortName": "João Carlos",
     "role": "Machine Learning and Data Applied to Systems",
-    "tagline": "Researching machine learning for photovoltaic and energy systems at LACTEC, from soiling detection to demand forecasting.",
+    "tagline": "Machine learning for photovoltaic and energy systems, from soiling detection to demand forecasting. Looking for an internship starting in 2027.",
     "ctaContact": "Get in touch",
     "ctaResume": "Download CV"
   },
   "about": {
     "heading": "About",
-    "body": "I'm an Electrical Engineering student at the Federal University of Paraná (UFPR), with a technical background in Information Technology from TECPUC. I work as a research scholar at Lactec Institutes (Instituto de Tecnologia para o Desenvolvimento), on the CFG team, developing machine learning solutions for electrical and photovoltaic systems, from soiling detection to energy demand forecasting."
+    "body": "I'm an Electrical Engineering student at the Federal University of Paraná (UFPR), with a technical background in Information Technology from TECPUC. I was a research scholar at Lactec Institutes (Instituto de Tecnologia para o Desenvolvimento), on the CFG team, from 2025 to December 2026, developing machine learning solutions for electrical and photovoltaic systems, from soiling detection to energy demand forecasting. I am looking for an internship starting in 2027 in machine learning, data science or energy."
   },
   "projects": {
     "heading": "Projects",
@@ -90,18 +90,18 @@
       {
         "role": "Research Scholar (Bolsista)",
         "company": "Institutos Lactec (CFG Sector)",
-        "period": "2025 to Present",
+        "period": "2025 to Dec 2026",
         "bullets": [
-          "Develop machine learning models for photovoltaic monitoring and electrical demand forecasting, contributing to 6 INPI-registered software programs and 3 journal articles.",
-          "Work across the full pipeline, from weather and sensor data processing to deployable soiling-detection and load-forecasting models for residential and utility-scale systems."
+          "Developed machine learning models for photovoltaic monitoring and electrical demand forecasting, contributing to 6 INPI-registered software programs and 3 journal articles.",
+          "Worked across the full pipeline, from weather and sensor data processing to deployable soiling-detection and load-forecasting models for residential and utility-scale systems."
         ]
       },
       {
         "role": "Research Team Member",
         "company": "Rede Agrointeligente (funded by EMBRAPII)",
-        "period": "2025 to Present",
+        "period": "2025 to 2026",
         "bullets": [
-          "Contribute to a research project developing renewable generation and energy storage solutions for irrigated agriculture, aiming to cut costs and carbon emissions in rural power systems.",
+          "Contributed to a research project developing renewable generation and energy storage solutions for irrigated agriculture, aiming to cut costs and carbon emissions in rural power systems.",
           "Part of a multi-institution team coordinated by Bruno Knevitz Hammerschmitt, alongside researchers from LACTEC."
         ]
       }
@@ -208,7 +208,7 @@
           "Portuguese (native)",
           "English (advanced)",
           "German (intermediate)",
-          "French (basic)"
+          "Spanish (basic)"
         ]
       }
     ]
@@ -257,7 +257,7 @@
     },
     "experience": {
       "place": "Curitiba, Brazil",
-      "info": "LACTEC, CFG Sector (Research Scholar since 2025)"
+      "info": "LACTEC, CFG Sector (Research Scholar, 2025 to 2026)"
     },
     "publications-articles": {
       "place": "Basel, Switzerland",
